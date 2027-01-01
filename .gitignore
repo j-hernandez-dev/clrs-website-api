@@ -1,0 +1,29 @@
+# Lo que se compila
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Variables locales, credenciales y certificados
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Copias de la base de datos
+*.dump
+*.sql.gz
+
+# Registros y archivos temporales
+*.log
+*.tmp
+*.bak
+*~
+
+# Metadatos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
